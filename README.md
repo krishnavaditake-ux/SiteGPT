@@ -81,7 +81,7 @@ Webpage-QA-GenAI/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Webpage-QA-GenAI.git
+git clone https://github.com/krishnavaditake-ux/SiteGPT.git 
 ```
 
 ### 2. Navigate to the Project Directory
@@ -145,7 +145,7 @@ python app.py
 
 **Krishna Ajay Waditake**
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/krishnavaditake-ux
 
 ---
 
