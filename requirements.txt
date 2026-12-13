@@ -2,3 +2,5 @@ langchain
 python-dotenv
 langchain-openai
 ipykernel
+langchain_community
+beautifulsoup4  # used to scrap entire website data
