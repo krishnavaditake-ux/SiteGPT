@@ -1,4 +1,4 @@
-# 🌐 Webpage-QA-GenAI
+# 🌐 SiteGPT
 
 A Generative AI-powered application that allows users to ask questions about webpage content and receive relevant, context-aware answers using Retrieval-Augmented Generation (RAG).
 
