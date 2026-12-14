@@ -6,4 +6,7 @@ langchain_community
 beautifulsoup4  # used to scrap entire website data
 faiss-cpu
 langchain-ollama
+langchain-chroma
+chromadb
+langchain-classic
 #pip install -r requirements.txt
