@@ -15,8 +15,5 @@ SiteGPT is an AI-powered website chatbot that answers user questions based on we
 - Ollama
 - ChromaDB
 
-### Project Status
-🚧 Currently under development.
-
 ### Goal
 To build an AI chatbot that can understand website content and provide accurate, relevant answers to user queries.
